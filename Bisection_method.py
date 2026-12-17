@@ -16,7 +16,7 @@ def square_root_bisection(square_target, tolerance=1e-7, max_iterations=100):
 
         square = mid * mid
 
-        if abs(square - square_target) <= tolerance:
+        if abs(square - square_target) <= tolerance * tolerance:
             print(f"The square root of {square_target} is approximately {mid}")
             return mid
 
